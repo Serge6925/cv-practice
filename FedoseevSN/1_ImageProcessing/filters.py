@@ -312,13 +312,19 @@ class Neon(ImageFilter):
 
         magnitude = np.sqrt(gx ** 2 + gy ** 2)
 
-        edges = (magnitude > self.thr).astype(np.float32)
+        reference = np.percentile(magnitude, 98)
+        normalized = magnitude / (reference + 1e-5)
+        normalized = np.clip(normalized, 0.0, 1.0)
+
+        edge_threshold = np.clip(self.thr / 255.0, 0.01, 1.0)
+        edges = np.where(normalized > edge_threshold, normalized, 0.0)
+        edges = edges[..., np.newaxis]
 
         contours = np.zeros_like(img)
 
-        contours[..., 0] = edges * 255
-        contours[..., 1] = edges * 80
-        contours[..., 2] = edges * 255
+        contours[..., 0] = edges[..., 0] * 255
+        contours[..., 1] = edges[..., 0] * 80
+        contours[..., 2] = edges[..., 0] * 255
 
         # Небольшое размытие смягчает границы контура.
         inner_glow = self.gaussian_blur(contours, sigma=max(0.5, self.sigma * 0.5))
