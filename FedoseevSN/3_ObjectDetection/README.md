@@ -86,6 +86,8 @@ move yolov8s.onnx models\yolov8s.onnx
 
 Источники: [YOLOv5](https://github.com/ultralytics/yolov5), [YOLOv8 / Ultralytics](https://github.com/ultralytics/ultralytics), [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX).
 
+Для воспроизведения приведённого ниже эксперимента использованы [YOLOv5s](https://github.com/valentina-kustikova/cv-practice/blob/2f9f7280202b9719e55f219356aa13f30ab7ed60/ShkrebkoMS/3_ObjectDetection/models/yolov5s.onnx), [YOLOv8s](https://github.com/valentina-kustikova/cv-practice/blob/2f9f7280202b9719e55f219356aa13f30ab7ed60/ShkrebkoMS/3_ObjectDetection/models/yolov8s.onnx) и [YOLOX-s](https://github.com/valentina-kustikova/cv-practice/blob/2f9f7280202b9719e55f219356aa13f30ab7ed60/NikitinaVV/3_ObjectDetection/models/yolox_s.onnx) из репозитория курса. Положите файлы в `models/` под исходными именами.
+
 ## Запуск
 
 Укажите папку, в которой лежат разметка и `imgs_MOV03478`. Если архив создаёт два уровня `car_detection_dataset`, укажите внутреннюю папку.
@@ -217,13 +219,17 @@ IoU (Intersection over Union) — площадь пересечения двух
 
 ## Результаты экспериментов
 
-Заполняются после запуска валидации на реальном наборе данных.
+Качество оценено на всех 3456 кадрах `MOV03478` с 19324 размеченными автомобилями. Для всех моделей использованы порог уверенности 0.25, порог NMS 0.45 и порог IoU 0.50. Среда запуска — Windows, Intel Core i5-12450H, Python 3.12.16 и OpenCV 4.14.0, бэкенд OpenCV DNN на CPU.
+
+FPS измерен отдельно на первых 75 кадрах в последовательных запусках с четырьмя потоками OpenCV. Измерение включает чтение кадров, инференс, постобработку и вывод детекций, без записи видео.
 
 | Детектор | TP | FP | FN | TPR | FDR | F1 | FPS |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| YOLOv5s | — | — | — | — | — | — | — |
-| YOLOv8n | — | — | — | — | — | — | — |
-| YOLOX-s | — | — | — | — | — | — | — |
+| YOLOv5s | 17481 | 4099 | 1843 | 90.46% | 18.99% | 0.8547 | 2.12 |
+| YOLOv8s | 18645 | 5043 | 679 | 96.49% | 21.29% | 0.8670 | 1.75 |
+| YOLOX-s | 18812 | 4926 | 512 | 97.35% | 20.75% | 0.8737 | 1.69 |
+
+Наибольший TPR показал **YOLOX-s** (97.35%), наименьший FDR — **YOLOv5s** (18.99%). Наибольший F1 у **YOLOX-s** (0.8737). Самым быстрым в этом замере оказался **YOLOv5s** (2.12 кадра/с).
 
 ## Проверка реализации
 
