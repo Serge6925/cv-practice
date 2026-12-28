@@ -28,7 +28,6 @@ def cli_argument_parser():
     train.add_argument("-k", "--vocab-size", type=int, default=1000)
     train.add_argument("--vocab-images", type=int, default=500)
     train.add_argument("--max-descriptors", type=int, default=100_000)
-    train.add_argument("--pca", type=int, default=128)
     train.add_argument("--seed", type=int, default=42)
     train.add_argument("--image-size", type=int, default=640)
     train.add_argument("--nfeatures", type=int, default=1000)
@@ -60,7 +59,7 @@ def run_train(args):
     cnn = args.extractor in ("efficientnet_b0", "resnet50")
     extractor_params = ({"input_size": args.input_size, "device": args.device} if cnn else
                         {"image_size": args.image_size, "nfeatures": args.nfeatures, "device": "cpu"})
-    model = BagOfWords(args.extractor, extractor_params, args.vocab_size, args.pca,
+    model = BagOfWords(args.extractor, extractor_params, args.vocab_size,
                        args.classifier, args.seed)
     model.train(samples, loader.classes, args.vocab_images, args.max_descriptors)
     model.save_model(args.model)

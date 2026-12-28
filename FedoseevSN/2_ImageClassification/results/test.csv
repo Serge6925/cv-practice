@@ -7,10 +7,10 @@ test\NNSUDataset\00_Other\20260215_164204.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\20260215_164212.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\20260215_164453(0).jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\20260215_164509.jpg,00_Other,00_Other
-test\NNSUDataset\00_Other\IMG_20251121_132832.jpg,00_Other,01_NizhnyNovgorodKremlin
+test\NNSUDataset\00_Other\IMG_20251121_132832.jpg,00_Other,25_MoscowMSUHighRise
 test\NNSUDataset\00_Other\IMG_20251121_132841.jpg,00_Other,01_NizhnyNovgorodKremlin
-test\NNSUDataset\00_Other\IMG_3226.jpg,00_Other,14_MoscowKremlin
-test\NNSUDataset\00_Other\IMG_3251.jpg,00_Other,22_SirotkinHouse
+test\NNSUDataset\00_Other\IMG_3226.jpg,00_Other,00_Other
+test\NNSUDataset\00_Other\IMG_3251.jpg,00_Other,13_StPetersburgHermitage
 test\NNSUDataset\00_Other\IMG_3254.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\PXL_20260219_162607921.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\PXL_20260219_162853616.MP.jpg,00_Other,00_Other
@@ -20,11 +20,11 @@ test\NNSUDataset\00_Other\PXL_20260219_163754835.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\PXL_20260219_171631536.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\PXL_20260219_171856841.jpg,00_Other,00_Other
 test\NNSUDataset\00_Other\PXL_20260219_172049072.jpg,00_Other,00_Other
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-12-04.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-12-04.JPG,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-12-07.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-12-10.JPG,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-12-10.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-13-44.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-13-47.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-13-47.JPG,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-17-10.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-17-14.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-17-17.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -39,11 +39,11 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-20-23.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-20-28.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-20-32.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-21-23.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-21-26.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-27-41.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-21-26.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-27-41.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-27-44.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-49-39.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-49-46.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-49-46.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-49-49.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-53-26.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 12-54-53.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -54,7 +54,7 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-01-24.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-01-25.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-01-56.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-01-58.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-02-02.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-02-02.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-03-26.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-03-29.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-04-19.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -74,16 +74,16 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-10-35.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-10-36.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-10-41.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-10-47.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-12-16.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-12-16.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-12-22.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-12-25.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-14-06.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-12-25.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-14-06.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-14-07.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-15-14.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-16-45.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-16-47.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-31.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-32.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-31.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-32.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-35.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-17-39.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-19-18.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -91,7 +91,7 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-19-20.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-21-27.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-21-35.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-21-39.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-22-28.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-22-28.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-22-32.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-41-26.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-41-28.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -102,33 +102,33 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-43-32.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-43-37.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-44-49.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-44-51.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-34.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-34.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-37.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-41.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-47.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-41.JPG,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-47.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-45-49.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-48-30.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-48-32.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-48-36.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-49-35.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-49-37.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-49-53.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-49-53.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-52-11.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-52-39.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-52-41.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-53-51.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-53-51.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-53-55.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-44.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-46.JPG,01_NizhnyNovgorodKremlin,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-48.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-44.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-46.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-48.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-52.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-55-55.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-56-39.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-56-39.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-56-41.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-57-37.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-57-40.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-58-02.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-58-07.JPG,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-58-07.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-59-44.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-59-49.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 13-59-51.JPG,01_NizhnyNovgorodKremlin,14_MoscowKremlin
@@ -140,12 +140,12 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 14-02-36.JPG,01_NizhnyNovgo
 test\NNSUDataset\01_NizhnyNovgorodKremlin\2025-11-23 14-02-40.JPG,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20250228_161555.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20250228_161835.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131557.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131557.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131601.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131606.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131608.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131656.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131657.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131606.jpg,01_NizhnyNovgorodKremlin,07_StateBank
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131608.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131656.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131657.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131659.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131701.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_131702.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -158,12 +158,12 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132008.jpg,01_NizhnyNovgorodK
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132010.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132013.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132427.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132435.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132442.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132443.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132435.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132442.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_132443.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133541.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133557.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133558.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133558.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133602.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133603.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_133604.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
@@ -181,7 +181,7 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134345.jpg,01_NizhnyNovgorodK
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134405.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134406.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134411.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134423.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134423.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134432.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134434.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134525.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -196,23 +196,23 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134545.jpg,01_NizhnyNovgorodK
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134550.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134551.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134553.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134557.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134557.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134559.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134601.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134801.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134801.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134803.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_134806.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135241.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135243.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135258.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135300.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135302.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135309.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135300.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135302.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135309.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135311.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135313.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135318.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135318.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135321.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135328.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135328.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135335.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135337.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_135435.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -239,14 +239,14 @@ test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140052.jpg,01_NizhnyNovgorodK
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140101.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140222.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140223.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140225.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140225.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140229.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140239.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140242.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140244.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140257.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140239.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140242.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140244.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140257.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140258.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140259.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140259.jpg,01_NizhnyNovgorodKremlin,12_NizhnyNovgorodFair
 test\NNSUDataset\01_NizhnyNovgorodKremlin\20251124_140302.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-34-39.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-34-41.JPG,02_ChkalovStaircase,02_ChkalovStaircase
@@ -275,7 +275,7 @@ test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-02.JPG,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-05.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-08.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-11.JPG,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-16.JPG,02_ChkalovStaircase,02_ChkalovStaircase
+test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-16.JPG,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-20.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-43-24.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-44-19.JPG,02_ChkalovStaircase,02_ChkalovStaircase
@@ -294,11 +294,11 @@ test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-49-55.JPG,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-09.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-27.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-34.JPG,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-46.JPG,02_ChkalovStaircase,02_ChkalovStaircase
+test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-46.JPG,02_ChkalovStaircase,06_ChurchOfTheNativity
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-50-47.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-52-10.JPG,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-52-20.JPG,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-52-23.JPG,02_ChkalovStaircase,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-52-20.JPG,02_ChkalovStaircase,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-52-23.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-53-33.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-53-35.JPG,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\2025-11-23 12-54-39.JPG,02_ChkalovStaircase,02_ChkalovStaircase
@@ -313,7 +313,7 @@ test\NNSUDataset\02_ChkalovStaircase\20251124_132035.jpg,02_ChkalovStaircase,02_
 test\NNSUDataset\02_ChkalovStaircase\20251124_132118.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132126.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132129.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\20251124_132140.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
+test\NNSUDataset\02_ChkalovStaircase\20251124_132140.jpg,02_ChkalovStaircase,00_Other
 test\NNSUDataset\02_ChkalovStaircase\20251124_132159.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132200.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132207.jpg,02_ChkalovStaircase,02_ChkalovStaircase
@@ -322,7 +322,7 @@ test\NNSUDataset\02_ChkalovStaircase\20251124_132211.jpg,02_ChkalovStaircase,02_
 test\NNSUDataset\02_ChkalovStaircase\20251124_132221.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132226.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132344.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\20251124_132346.jpg,02_ChkalovStaircase,02_ChkalovStaircase
+test\NNSUDataset\02_ChkalovStaircase\20251124_132346.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
 test\NNSUDataset\02_ChkalovStaircase\20251124_132347.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132352.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132353.jpg,02_ChkalovStaircase,02_ChkalovStaircase
@@ -334,11 +334,11 @@ test\NNSUDataset\02_ChkalovStaircase\20251124_132508.jpg,02_ChkalovStaircase,02_
 test\NNSUDataset\02_ChkalovStaircase\20251124_132509.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132511.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132513.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\20251124_132533.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
+test\NNSUDataset\02_ChkalovStaircase\20251124_132533.jpg,02_ChkalovStaircase,00_Other
 test\NNSUDataset\02_ChkalovStaircase\20251124_132546.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\02_ChkalovStaircase\20251124_132547.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
+test\NNSUDataset\02_ChkalovStaircase\20251124_132547.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132551.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
-test\NNSUDataset\02_ChkalovStaircase\20251124_132553.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
+test\NNSUDataset\02_ChkalovStaircase\20251124_132553.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132558.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132625.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_132627.jpg,02_ChkalovStaircase,02_ChkalovStaircase
@@ -360,8 +360,8 @@ test\NNSUDataset\02_ChkalovStaircase\20251124_133021.jpg,02_ChkalovStaircase,02_
 test\NNSUDataset\02_ChkalovStaircase\20251124_133024.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
 test\NNSUDataset\02_ChkalovStaircase\20251124_133031.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
 test\NNSUDataset\02_ChkalovStaircase\20251124_133032.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
-test\NNSUDataset\02_ChkalovStaircase\20251124_133438.jpg,02_ChkalovStaircase,14_MoscowKremlin
-test\NNSUDataset\02_ChkalovStaircase\20251124_133439.jpg,02_ChkalovStaircase,01_NizhnyNovgorodKremlin
+test\NNSUDataset\02_ChkalovStaircase\20251124_133438.jpg,02_ChkalovStaircase,02_ChkalovStaircase
+test\NNSUDataset\02_ChkalovStaircase\20251124_133439.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_133448.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_133449.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\20251124_133453.jpg,02_ChkalovStaircase,02_ChkalovStaircase
@@ -371,7 +371,7 @@ test\NNSUDataset\02_ChkalovStaircase\20251124_133701.jpg,02_ChkalovStaircase,02_
 test\NNSUDataset\02_ChkalovStaircase\IMG_20251208_083429_419.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\IMG_20251208_083440_156.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\NNSUDataset\02_ChkalovStaircase\IMG_20251208_083449_515.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\NNSUDataset\03_RukavishnikovEstate\20251127_094711.jpg,03_RukavishnikovEstate,00_Other
+test\NNSUDataset\03_RukavishnikovEstate\20251127_094711.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_094714.jpg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\20251127_094739.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_094742.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
@@ -418,7 +418,7 @@ test\NNSUDataset\03_RukavishnikovEstate\20251127_095356.jpg,03_RukavishnikovEsta
 test\NNSUDataset\03_RukavishnikovEstate\20251127_095357.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_095402.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_095408.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
-test\NNSUDataset\03_RukavishnikovEstate\20251127_095412.jpg,03_RukavishnikovEstate,24_MoscowPashkovHouse
+test\NNSUDataset\03_RukavishnikovEstate\20251127_095412.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_095430.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\20251127_095451.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_1624.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
@@ -431,7 +431,7 @@ test\NNSUDataset\03_RukavishnikovEstate\IMG_1635.jpeg,03_RukavishnikovEstate,03_
 test\NNSUDataset\03_RukavishnikovEstate\IMG_1637.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5773.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5774.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5775.jpeg,03_RukavishnikovEstate,23_Nizhpolograf
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5775.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5777.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5778.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5779.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
@@ -446,23 +446,23 @@ test\NNSUDataset\03_RukavishnikovEstate\IMG_5790.jpeg,03_RukavishnikovEstate,03_
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5791.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5792.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5793.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5794.jpeg,03_RukavishnikovEstate,00_Other
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5794.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5796.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5803.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5804.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5805.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5806.jpeg,03_RukavishnikovEstate,14_MoscowKremlin
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5804.jpeg,03_RukavishnikovEstate,14_MoscowKremlin
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5805.jpeg,03_RukavishnikovEstate,14_MoscowKremlin
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5806.jpeg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5808.jpeg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5809.jpeg,03_RukavishnikovEstate,03_RukavishnikovEstate
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5811.jpeg,03_RukavishnikovEstate,13_StPetersburgHermitage
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5811.jpeg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5812.jpeg,03_RukavishnikovEstate,13_StPetersburgHermitage
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5816.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5817.jpeg,03_RukavishnikovEstate,00_Other
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5816.jpeg,03_RukavishnikovEstate,13_StPetersburgHermitage
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5817.jpeg,03_RukavishnikovEstate,13_StPetersburgHermitage
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5818.jpeg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5819.jpeg,03_RukavishnikovEstate,00_Other
 test\NNSUDataset\03_RukavishnikovEstate\IMG_5820.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\03_RukavishnikovEstate\IMG_5822.jpeg,03_RukavishnikovEstate,00_Other
-test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-23-18.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
+test\NNSUDataset\03_RukavishnikovEstate\IMG_5822.jpeg,03_RukavishnikovEstate,13_StPetersburgHermitage
+test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-23-18.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-23-21.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-23-22.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-23-31.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -474,11 +474,11 @@ test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-24-21.JPG,04_ArkhangelskC
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-24-54.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-24-56.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-25-01.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-25-32.JPG,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-25-32.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-25-35.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-26-04.JPG,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-26-04.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-26-05.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
-test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-26-07.JPG,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-26-07.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-27-16.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-27-18.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-27-20.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -486,7 +486,7 @@ test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-27-35.JPG,04_ArkhangelskC
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-27-38.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-29-15.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-29-34.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-29-37.JPG,04_ArkhangelskCathedral,04_ArkhangelskCathedral
+test\NNSUDataset\04_ArkhangelskCathedral\2025-11-23 13-29-37.JPG,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\20251124_134951.jpg,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\20251124_134956.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\20251124_134957.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -503,7 +503,7 @@ test\NNSUDataset\04_ArkhangelskCathedral\20251124_135116.jpg,04_ArkhangelskCathe
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1663.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1664.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1665.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\IMG_1666.jpeg,04_ArkhangelskCathedral,12_NizhnyNovgorodFair
+test\NNSUDataset\04_ArkhangelskCathedral\IMG_1666.jpeg,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1674.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1675.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1678.jpeg,04_ArkhangelskCathedral,14_MoscowKremlin
@@ -512,10 +512,10 @@ test\NNSUDataset\04_ArkhangelskCathedral\IMG_1680.jpeg,04_ArkhangelskCathedral,0
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1687.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_1689.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5838.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\IMG_5841.jpeg,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\NNSUDataset\04_ArkhangelskCathedral\IMG_5841.jpeg,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5843.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5846.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\IMG_5847.jpeg,04_ArkhangelskCathedral,13_StPetersburgHermitage
+test\NNSUDataset\04_ArkhangelskCathedral\IMG_5847.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5848.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5849.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5850.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -523,7 +523,7 @@ test\NNSUDataset\04_ArkhangelskCathedral\IMG_5852.jpeg,04_ArkhangelskCathedral,0
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5855.jpeg,04_ArkhangelskCathedral,14_MoscowKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5860.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5863.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\NNSUDataset\04_ArkhangelskCathedral\IMG_5864.jpeg,04_ArkhangelskCathedral,00_Other
+test\NNSUDataset\04_ArkhangelskCathedral\IMG_5864.jpeg,04_ArkhangelskCathedral,01_NizhnyNovgorodKremlin
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5865.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5866.jpeg,04_ArkhangelskCathedral,00_Other
 test\NNSUDataset\04_ArkhangelskCathedral\IMG_5867.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -555,7 +555,7 @@ test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103604.jpg,05_Pechersky
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103605.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103607.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103610.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103620.jpg,05_PecherskyAscensionMonastery,01_NizhnyNovgorodKremlin
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103620.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103632.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103640.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103645.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
@@ -563,24 +563,24 @@ test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103647.jpg,05_Pechersky
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103654.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103656.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103658.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103707.jpg,05_PecherskyAscensionMonastery,07_StateBank
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103707.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103808.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103811.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103846.jpg,05_PecherskyAscensionMonastery,02_ChkalovStaircase
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_103950.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104013.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104017.jpg,05_PecherskyAscensionMonastery,02_ChkalovStaircase
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104017.jpg,05_PecherskyAscensionMonastery,01_NizhnyNovgorodKremlin
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104021.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104031.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104052.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104054.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104058.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104059.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104103.jpg,05_PecherskyAscensionMonastery,04_ArkhangelskCathedral
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104103.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104108.jpg,05_PecherskyAscensionMonastery,04_ArkhangelskCathedral
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104217.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104300.jpg,05_PecherskyAscensionMonastery,02_ChkalovStaircase
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104304.jpg,05_PecherskyAscensionMonastery,14_MoscowKremlin
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104304.jpg,05_PecherskyAscensionMonastery,02_ChkalovStaircase
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104351.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104354.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104356.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
@@ -591,7 +591,7 @@ test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104619.jpg,05_Pechersky
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104622.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104623.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104629.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104632.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
+test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104632.jpg,05_PecherskyAscensionMonastery,14_MoscowKremlin
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104718.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104720.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\NNSUDataset\05_PecherskyAscensionMonastery\20251127_104723.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
@@ -605,17 +605,17 @@ test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-12-46.JPG,06_ChurchOfTheNa
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-12-50.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-00.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-03.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-07.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-28.JPG,06_ChurchOfTheNativity,25_MoscowMSUHighRise
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-29.JPG,06_ChurchOfTheNativity,25_MoscowMSUHighRise
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-07.JPG,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-28.JPG,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-29.JPG,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-13-37.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-02.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-02.JPG,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-06.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-10.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-48.JPG,06_ChurchOfTheNativity,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-48.JPG,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-51.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-57.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-59.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-14-59.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-15-02.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-16-09.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-16-13.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -629,8 +629,8 @@ test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-17-54.JPG,06_ChurchOfTheNa
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-17-59.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-18-31.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-18-37.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-04.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-09.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-04.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
+test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-09.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-12.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-21.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-25.JPG,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -638,13 +638,13 @@ test\NNSUDataset\06_ChurchOfTheNativity\2025-11-23 14-19-29.JPG,06_ChurchOfTheNa
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1731.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1734.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1735.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_1736.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_1737.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_1736.jpeg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_1737.jpeg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1738.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1739.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1740.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1741.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_1742.jpeg,06_ChurchOfTheNativity,01_NizhnyNovgorodKremlin
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_1742.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1743.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1744.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1745.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -666,7 +666,7 @@ test\NNSUDataset\06_ChurchOfTheNativity\IMG_1760.jpeg,06_ChurchOfTheNativity,06_
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1761.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1762.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1763.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_1764.jpeg,06_ChurchOfTheNativity,01_NizhnyNovgorodKremlin
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_1764.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1765.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1766.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_1767.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -704,13 +704,13 @@ test\NNSUDataset\06_ChurchOfTheNativity\IMG_6017.jpeg,06_ChurchOfTheNativity,06_
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6018.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6024.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6030.jpeg,06_ChurchOfTheNativity,14_MoscowKremlin
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_6031.jpeg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_6031.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6033.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_6042.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_6042.jpeg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6043.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6070.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_6076.jpeg,06_ChurchOfTheNativity,01_NizhnyNovgorodKremlin
-test\NNSUDataset\06_ChurchOfTheNativity\IMG_6091.jpeg,06_ChurchOfTheNativity,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_6076.jpeg,06_ChurchOfTheNativity,00_Other
+test\NNSUDataset\06_ChurchOfTheNativity\IMG_6091.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6098.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6099.jpeg,06_ChurchOfTheNativity,03_RukavishnikovEstate
 test\NNSUDataset\06_ChurchOfTheNativity\IMG_6100.jpeg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -731,7 +731,7 @@ test\NNSUDataset\07_StateBank\2025-11-23 11-58-10.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 11-58-14.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 11-58-20.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 11-58-30.JPG,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\2025-11-23 11-59-15.JPG,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\2025-11-23 11-59-15.JPG,07_StateBank,14_MoscowKremlin
 test\NNSUDataset\07_StateBank\2025-11-23 11-59-29.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 11-59-46.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 11-59-48.JPG,07_StateBank,07_StateBank
@@ -747,8 +747,8 @@ test\NNSUDataset\07_StateBank\2025-11-23 12-02-31.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 12-02-39.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 12-02-47.JPG,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\2025-11-23 12-02-51.JPG,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\20251124_142824.jpg,07_StateBank,14_MoscowKremlin
-test\NNSUDataset\07_StateBank\20251124_142827.jpg,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\20251124_142824.jpg,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\20251124_142827.jpg,07_StateBank,12_NizhnyNovgorodFair
 test\NNSUDataset\07_StateBank\20251124_142830.jpg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\20251124_142831.jpg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\20251124_142850.jpg,07_StateBank,07_StateBank
@@ -798,18 +798,18 @@ test\NNSUDataset\07_StateBank\IMG_1567.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_1568.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_1571.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_1572.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_1577.jpeg,07_StateBank,11_SpasskyOldFairCathedral
+test\NNSUDataset\07_StateBank\IMG_1577.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5548.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5549.jpeg,07_StateBank,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\07_StateBank\IMG_5549.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5550.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5551.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5552.jpeg,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\IMG_5551.jpeg,07_StateBank,00_Other
+test\NNSUDataset\07_StateBank\IMG_5552.jpeg,07_StateBank,00_Other
 test\NNSUDataset\07_StateBank\IMG_5553.jpeg,07_StateBank,12_NizhnyNovgorodFair
 test\NNSUDataset\07_StateBank\IMG_5556.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5557.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5560.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\07_StateBank\IMG_5569.jpeg,07_StateBank,00_Other
-test\NNSUDataset\07_StateBank\IMG_5570.jpeg,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\IMG_5557.jpeg,07_StateBank,14_MoscowKremlin
+test\NNSUDataset\07_StateBank\IMG_5560.jpeg,07_StateBank,05_PecherskyAscensionMonastery
+test\NNSUDataset\07_StateBank\IMG_5569.jpeg,07_StateBank,07_StateBank
+test\NNSUDataset\07_StateBank\IMG_5570.jpeg,07_StateBank,04_ArkhangelskCathedral
 test\NNSUDataset\07_StateBank\IMG_5571.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5572.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5575.jpeg,07_StateBank,07_StateBank
@@ -837,7 +837,7 @@ test\NNSUDataset\07_StateBank\IMG_5611.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5612.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5617.jpeg,07_StateBank,07_StateBank
 test\NNSUDataset\07_StateBank\IMG_5619.jpeg,07_StateBank,07_StateBank
-test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-10-37.JPG,08_PalaceOfLabor,08_PalaceOfLabor
+test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-10-37.JPG,08_PalaceOfLabor,12_NizhnyNovgorodFair
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-10-40.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-11-14.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-11-16.JPG,08_PalaceOfLabor,08_PalaceOfLabor
@@ -856,18 +856,18 @@ test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-15-22.JPG,08_PalaceOfLabor,08_Pa
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-15-35.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-15-40.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 12-15-44.JPG,08_PalaceOfLabor,08_PalaceOfLabor
-test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-40-39.JPG,08_PalaceOfLabor,18_MoscowCathedralOfChristTheSavior
+test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-40-39.JPG,08_PalaceOfLabor,12_NizhnyNovgorodFair
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-40-42.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-40-45.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-16.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-18.JPG,08_PalaceOfLabor,08_PalaceOfLabor
-test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-20.JPG,08_PalaceOfLabor,14_MoscowKremlin
-test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-22.JPG,08_PalaceOfLabor,14_MoscowKremlin
+test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-20.JPG,08_PalaceOfLabor,12_NizhnyNovgorodFair
+test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-41-22.JPG,08_PalaceOfLabor,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-42-29.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-42-32.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-42-35.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-42-37.JPG,08_PalaceOfLabor,08_PalaceOfLabor
-test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-46-01.JPG,08_PalaceOfLabor,14_MoscowKremlin
+test\NNSUDataset\08_PalaceOfLabor\2025-11-23 13-46-01.JPG,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\20251124_141422.jpg,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\20251124_141423.jpg,08_PalaceOfLabor,08_PalaceOfLabor
 test\NNSUDataset\08_PalaceOfLabor\20251124_141428.jpg,08_PalaceOfLabor,08_PalaceOfLabor
@@ -929,8 +929,8 @@ test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_100630.jpg,09_NizhnyN
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_100653.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_100654.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_100657.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
-test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101011.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
-test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101015.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101011.jpg,09_NizhnyNovgorodCathedralMosque,00_Other
+test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101015.jpg,09_NizhnyNovgorodCathedralMosque,00_Other
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101203.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101355.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101357.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
@@ -941,7 +941,7 @@ test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101426.jpg,09_NizhnyN
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101432.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101435.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101439.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
-test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101449.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101449.jpg,09_NizhnyNovgorodCathedralMosque,00_Other
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101452.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101455.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101456.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
@@ -950,7 +950,7 @@ test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101500.jpg,09_NizhnyN
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101503.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101543.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\09_NizhnyNovgorodCathedralMosque\20251127_101545.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
-test\NNSUDataset\10_AlexanderNevskyCathedral\2025-11-23 15-09-01.JPG,10_AlexanderNevskyCathedral,17_MoscowStBasilsCathedral
+test\NNSUDataset\10_AlexanderNevskyCathedral\2025-11-23 15-09-01.JPG,10_AlexanderNevskyCathedral,14_MoscowKremlin
 test\NNSUDataset\10_AlexanderNevskyCathedral\2025-11-23 15-09-06.JPG,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\2025-11-23 15-09-09.JPG,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\2025-11-23 15-12-22.JPG,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
@@ -1023,9 +1023,9 @@ test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1955.jpeg,10_AlexanderNevskyCat
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1958.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1959.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1960.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1961.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
+test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1961.jpeg,10_AlexanderNevskyCathedral,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1962.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1963.jpeg,10_AlexanderNevskyCathedral,25_MoscowMSUHighRise
+test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_1963.jpeg,10_AlexanderNevskyCathedral,26_StPeterSmolnyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6232.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6233.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6234.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
@@ -1064,7 +1064,7 @@ test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6290.jpeg,10_AlexanderNevskyCat
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6291.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6292.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\NNSUDataset\10_AlexanderNevskyCathedral\IMG_6293.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-50-34.JPG,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
+test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-50-34.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-50-36.JPG,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-50-58.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-51-01.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
@@ -1090,7 +1090,7 @@ test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-56-39.JPG,11_SpasskyOl
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-56-42.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-57-15.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\NNSUDataset\11_SpasskyOldFairCathedral\2025-11-23 14-57-24.JPG,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\NNSUDataset\11_SpasskyOldFairCathedral\20251208_083208_083.jpg,11_SpasskyOldFairCathedral,14_MoscowKremlin
+test\NNSUDataset\11_SpasskyOldFairCathedral\20251208_083208_083.jpg,11_SpasskyOldFairCathedral,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\12_NizhnyNovgorodFair\20231116_161558.jpg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-32-35.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-32-41.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1102,7 +1102,7 @@ test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-37-06.JPG,12_NizhnyNovgorod
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-39-07.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-39-17.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-41-15.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-41-24.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
+test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-41-24.JPG,12_NizhnyNovgorodFair,10_AlexanderNevskyCathedral
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-42-16.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-42-22.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\2025-11-23 14-42-55.JPG,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1119,19 +1119,19 @@ test\NNSUDataset\12_NizhnyNovgorodFair\20251109_161727.jpg,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\20251109_161930.jpg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\20251109_162336.jpg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1801.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1803.jpeg,12_NizhnyNovgorodFair,14_MoscowKremlin
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1803.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1804.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1805.jpeg,12_NizhnyNovgorodFair,14_MoscowKremlin
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1807.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1808.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1809.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1810.jpeg,12_NizhnyNovgorodFair,13_StPetersburgHermitage
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1810.jpeg,12_NizhnyNovgorodFair,00_Other
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1811.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1812.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1813.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1814.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1815.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1821.jpeg,12_NizhnyNovgorodFair,23_Nizhpolograf
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1821.jpeg,12_NizhnyNovgorodFair,00_Other
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1822.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1823.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1824.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1167,7 +1167,7 @@ test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1855.jpeg,12_NizhnyNovgorodFair,12_Ni
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1856.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1857.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1858.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1859.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1859.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1860.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1861.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1862.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
@@ -1175,7 +1175,7 @@ test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1865.jpeg,12_NizhnyNovgorodFair,03_Ru
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1866.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1867.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1868.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1869.jpeg,12_NizhnyNovgorodFair,23_Nizhpolograf
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1869.jpeg,12_NizhnyNovgorodFair,20_StPeterRussianMuseum
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_1870.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6123.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6124.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1186,15 +1186,15 @@ test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6128.jpeg,12_NizhnyNovgorodFair,12_Ni
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6129.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6130.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6131.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6132.jpeg,12_NizhnyNovgorodFair,23_Nizhpolograf
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6133.jpeg,12_NizhnyNovgorodFair,00_Other
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6132.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6133.jpeg,12_NizhnyNovgorodFair,23_Nizhpolograf
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6134.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6135.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6136.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6137.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6137.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6138.jpeg,12_NizhnyNovgorodFair,20_StPeterRussianMuseum
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6141.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6143.jpeg,12_NizhnyNovgorodFair,00_Other
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6143.jpeg,12_NizhnyNovgorodFair,10_AlexanderNevskyCathedral
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6144.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6145.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6150.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1203,7 +1203,7 @@ test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6152.jpeg,12_NizhnyNovgorodFair,12_Ni
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6153.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6154.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6155.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6156.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6156.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6157.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6159.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6161.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
@@ -1214,25 +1214,25 @@ test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6165.jpeg,12_NizhnyNovgorodFair,12_Ni
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6166.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6167.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6168.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6169.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6169.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6170.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6173.jpeg,12_NizhnyNovgorodFair,08_PalaceOfLabor
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6176.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6186.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6186.jpeg,12_NizhnyNovgorodFair,09_NizhnyNovgorodCathedralMosque
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6187.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6194.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6194.jpeg,12_NizhnyNovgorodFair,23_Nizhpolograf
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6195.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6196.jpeg,12_NizhnyNovgorodFair,15_NNStateAcademicDramaTheaterGorky
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6197.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6197.jpeg,12_NizhnyNovgorodFair,00_Other
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6198.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6199.jpeg,12_NizhnyNovgorodFair,00_Other
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6201.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6201.jpeg,12_NizhnyNovgorodFair,00_Other
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6211.jpeg,12_NizhnyNovgorodFair,00_Other
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6212.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6213.jpeg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6213.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6214.jpeg,12_NizhnyNovgorodFair,00_Other
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6215.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
-test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6223.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6215.jpeg,12_NizhnyNovgorodFair,00_Other
+test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6223.jpeg,12_NizhnyNovgorodFair,10_AlexanderNevskyCathedral
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6224.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\12_NizhnyNovgorodFair\IMG_6228.jpeg,12_NizhnyNovgorodFair,03_RukavishnikovEstate
 test\NNSUDataset\13_StPetersburgHermitage\DSC01987.JPG,13_StPetersburgHermitage,13_StPetersburgHermitage
@@ -1240,19 +1240,19 @@ test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1579.jpeg,15_NNStateAca
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1580.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1581.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1585.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1586.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1586.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1587.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1589.jpeg,15_NNStateAcademicDramaTheaterGorky,22_SirotkinHouse
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1589.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1590.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1592.jpeg,15_NNStateAcademicDramaTheaterGorky,22_SirotkinHouse
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1596.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1592.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1596.jpeg,15_NNStateAcademicDramaTheaterGorky,10_AlexanderNevskyCathedral
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1597.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1598.jpeg,15_NNStateAcademicDramaTheaterGorky,13_StPetersburgHermitage
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1599.jpeg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1600.jpeg,15_NNStateAcademicDramaTheaterGorky,13_StPetersburgHermitage
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1601.jpeg,15_NNStateAcademicDramaTheaterGorky,02_ChkalovStaircase
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1598.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1599.jpeg,15_NNStateAcademicDramaTheaterGorky,13_StPetersburgHermitage
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1600.jpeg,15_NNStateAcademicDramaTheaterGorky,14_MoscowKremlin
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1601.jpeg,15_NNStateAcademicDramaTheaterGorky,14_MoscowKremlin
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_1602.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5623.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5623.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5624.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5629.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5630.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
@@ -1266,43 +1266,43 @@ test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5643.jpeg,15_NNStateAca
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5644.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5646.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5647.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5653.jpeg,15_NNStateAcademicDramaTheaterGorky,13_StPetersburgHermitage
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5654.jpeg,15_NNStateAcademicDramaTheaterGorky,13_StPetersburgHermitage
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5653.jpeg,15_NNStateAcademicDramaTheaterGorky,07_StateBank
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5654.jpeg,15_NNStateAcademicDramaTheaterGorky,07_StateBank
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5655.jpeg,15_NNStateAcademicDramaTheaterGorky,07_StateBank
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5656.jpeg,15_NNStateAcademicDramaTheaterGorky,25_MoscowMSUHighRise
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5656.jpeg,15_NNStateAcademicDramaTheaterGorky,02_ChkalovStaircase
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5659.jpeg,15_NNStateAcademicDramaTheaterGorky,07_StateBank
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5662.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5663.jpeg,15_NNStateAcademicDramaTheaterGorky,07_StateBank
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5663.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5668.jpeg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5675.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5675.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5677.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5678.jpeg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5679.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5680.jpeg,15_NNStateAcademicDramaTheaterGorky,22_SirotkinHouse
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5685.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5703.jpeg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5685.jpeg,15_NNStateAcademicDramaTheaterGorky,22_SirotkinHouse
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5703.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5704.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5705.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5705.jpeg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5706.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5707.jpeg,15_NNStateAcademicDramaTheaterGorky,00_Other
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5710.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5713.jpeg,15_NNStateAcademicDramaTheaterGorky,11_SpasskyOldFairCathedral
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5714.jpeg,15_NNStateAcademicDramaTheaterGorky,11_SpasskyOldFairCathedral
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5713.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5714.jpeg,15_NNStateAcademicDramaTheaterGorky,03_RukavishnikovEstate
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5715.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5719.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5720.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5720.jpeg,15_NNStateAcademicDramaTheaterGorky,20_StPeterRussianMuseum
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5721.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5722.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5723.jpeg,15_NNStateAcademicDramaTheaterGorky,24_MoscowPashkovHouse
+test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5723.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5724.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5725.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5726.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5728.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\15_NNStateAcademicDramaTheaterGorky\IMG_5729.jpeg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1698.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1699.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,03_RukavishnikovEstate
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1700.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,03_RukavishnikovEstate
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1701.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1699.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,06_ChurchOfTheNativity
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1700.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1701.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,04_ArkhangelskCathedral
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1704.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1708.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1709.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
@@ -1311,40 +1311,40 @@ test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1713.jpeg,16_Churc
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1715.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1720.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1721.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1727.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1728.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,01_NizhnyNovgorodKremlin
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1727.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,14_MoscowKremlin
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1728.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,14_MoscowKremlin
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_1729.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5887.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,14_MoscowKremlin
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5887.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,02_ChkalovStaircase
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5888.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5889.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5890.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5891.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5891.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,06_ChurchOfTheNativity
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5892.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5898.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5899.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5906.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,08_PalaceOfLabor
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5907.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,06_ChurchOfTheNativity
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5906.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5907.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5908.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5909.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5909.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5911.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5915.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5915.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,10_AlexanderNevskyCathedral
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5924.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,07_StateBank
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5930.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,14_MoscowKremlin
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5933.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,19_StPeterStIsaacsCathedral
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5934.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5935.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5938.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,06_ChurchOfTheNativity
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5930.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,08_PalaceOfLabor
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5933.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,08_PalaceOfLabor
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5934.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5935.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,19_StPeterStIsaacsCathedral
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5938.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,14_MoscowKremlin
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5940.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5941.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5942.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5941.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,02_ChkalovStaircase
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5942.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5943.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5952.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5953.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5956.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5957.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5958.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5963.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,11_SpasskyOldFairCathedral
-test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5975.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,08_PalaceOfLabor
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5958.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,12_NizhnyNovgorodFair
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5963.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5975.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,00_Other
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5983.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5984.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\NNSUDataset\16_ChurchOfTheNativityWithTheRoyalChapel\IMG_5985.jpeg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
@@ -1358,16 +1358,16 @@ test\NNSUDataset\19_StPeterStIsaacsCathedral\DSC02010.JPG,19_StPeterStIsaacsCath
 test\NNSUDataset\19_StPeterStIsaacsCathedral\DSC02014.JPG,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\DSC02017.JPG,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\DSC02018.JPG,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
-test\NNSUDataset\19_StPeterStIsaacsCathedral\x_13c691d2.jpg,19_StPeterStIsaacsCathedral,07_StateBank
+test\NNSUDataset\19_StPeterStIsaacsCathedral\x_13c691d2.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\x_43a09093.jpg,19_StPeterStIsaacsCathedral,14_MoscowKremlin
-test\NNSUDataset\19_StPeterStIsaacsCathedral\x_74b504bd.jpg,19_StPeterStIsaacsCathedral,09_NizhnyNovgorodCathedralMosque
+test\NNSUDataset\19_StPeterStIsaacsCathedral\x_74b504bd.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\x_a73a1f36.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\x_b5662ffb.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\x_d1f35d72.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\19_StPeterStIsaacsCathedral\x_d2767054.jpg,19_StPeterStIsaacsCathedral,19_StPeterStIsaacsCathedral
-test\NNSUDataset\21_StPeterKazanCathedral\DSC01971.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
+test\NNSUDataset\21_StPeterKazanCathedral\DSC01971.JPG,21_StPeterKazanCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC01972.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
-test\NNSUDataset\21_StPeterKazanCathedral\DSC01973.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
+test\NNSUDataset\21_StPeterKazanCathedral\DSC01973.JPG,21_StPeterKazanCathedral,19_StPeterStIsaacsCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC01974.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC01977.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC01978.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
@@ -1375,8 +1375,8 @@ test\NNSUDataset\21_StPeterKazanCathedral\DSC01979.JPG,21_StPeterKazanCathedral,
 test\NNSUDataset\21_StPeterKazanCathedral\DSC01980.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC07390.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
 test\NNSUDataset\21_StPeterKazanCathedral\DSC07391.JPG,21_StPeterKazanCathedral,21_StPeterKazanCathedral
-test\ExtDataset\00_Other\006666_800x531.jpg,00_Other,01_NizhnyNovgorodKremlin
-test\ExtDataset\00_Other\171447759-4b20d3fdc1e17a475c37de6a14865de70059e053_704.jpg,00_Other,00_Other
+test\ExtDataset\00_Other\006666_800x531.jpg,00_Other,14_MoscowKremlin
+test\ExtDataset\00_Other\171447759-4b20d3fdc1e17a475c37de6a14865de70059e053_704.jpg,00_Other,23_Nizhpolograf
 test\ExtDataset\00_Other\3.jpg,00_Other,00_Other
 test\ExtDataset\00_Other\30caef5fd290c386c6d64e00e9da3ea9210fe2cf.jpg,00_Other,00_Other
 test\ExtDataset\00_Other\625bad4f2af842dcacbfdb8151640124.jpg,00_Other,00_Other
@@ -1385,17 +1385,17 @@ test\ExtDataset\00_Other\a4aa0b99e9c8f10854076eb393d5955c.jpeg,00_Other,00_Other
 test\ExtDataset\00_Other\bp.jpeg,00_Other,23_Nizhpolograf
 test\ExtDataset\00_Other\img1.jpg,00_Other,23_Nizhpolograf
 test\ExtDataset\00_Other\origin.jpg,00_Other,00_Other
-test\ExtDataset\00_Other\scale_1200.jpg,00_Other,00_Other
+test\ExtDataset\00_Other\scale_1200.jpg,00_Other,23_Nizhpolograf
 test\ExtDataset\01_NizhnyNovgorodKremlin\10481_0.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\11038_foto_2_02.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\12675.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\16-1.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\1628766315_1_-zastavka_-img_20210613_124447.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\2019_09_16-1-320x260.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\ExtDataset\01_NizhnyNovgorodKremlin\3lrr9s08258y3_7v1flu.jpeg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\ExtDataset\01_NizhnyNovgorodKremlin\3lrr9s08258y3_7v1flu.jpeg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\3u3jtl43xq4g8g40cosw88wgg.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\5e402d5370a98-6255-nizhegorodskij-kreml.jpeg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\ExtDataset\01_NizhnyNovgorodKremlin\5ea17e37-4fa8-4605-b2b0-5fb70ec16520.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
+test\ExtDataset\01_NizhnyNovgorodKremlin\5ea17e37-4fa8-4605-b2b0-5fb70ec16520.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\601e6576-e5f1-53e8-82d4-e35fc0276b5f.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\655b7f25ed97fa8a09c6dae9.1600x1200.jpeg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\7b187e80-3e8c-4663-8999-e3237ebc5a62.png,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -1404,15 +1404,15 @@ test\ExtDataset\01_NizhnyNovgorodKremlin\87764218_b.jpg,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\aAAAAgKvveA-1920.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\ExtDataset\01_NizhnyNovgorodKremlin\c27093fe6dbb17230e73a62ecaa8e5cb.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\caption.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
-test\ExtDataset\01_NizhnyNovgorodKremlin\castle-7034765_1920.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\ExtDataset\01_NizhnyNovgorodKremlin\castle-7034765_1920.jpg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\d2945fcf-83ac-4579-a53f-e3a44ef0c7ef.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\Dmitrovskaya_Tower_at_night_06-2019.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\ExtDataset\01_NizhnyNovgorodKremlin\fe4492ac3a7e6fd7d4ec7cd02210064896d05d41f6ed0c63c955227cbc785afa.jpeg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\ExtDataset\01_NizhnyNovgorodKremlin\fe4492ac3a7e6fd7d4ec7cd02210064896d05d41f6ed0c63c955227cbc785afa.jpeg,01_NizhnyNovgorodKremlin,14_MoscowKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\Frame_177.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\hr8oka4fsg7wick2xltygh8ojui47wxi.jpeg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\images.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\kreml-_1_.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
-test\ExtDataset\01_NizhnyNovgorodKremlin\Kreml.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
+test\ExtDataset\01_NizhnyNovgorodKremlin\Kreml.jpg,01_NizhnyNovgorodKremlin,02_ChkalovStaircase
 test\ExtDataset\01_NizhnyNovgorodKremlin\kremlin.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\kremlposle.png,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
 test\ExtDataset\01_NizhnyNovgorodKremlin\lqnh210enzkme782hwzko5122xawzvc1.jpg,01_NizhnyNovgorodKremlin,01_NizhnyNovgorodKremlin
@@ -1463,10 +1463,10 @@ test\ExtDataset\02_ChkalovStaircase\scale_1200_3.png,02_ChkalovStaircase,02_Chka
 test\ExtDataset\02_ChkalovStaircase\scale_1200_4.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\ExtDataset\02_ChkalovStaircase\scale_1200_5.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\ExtDataset\02_ChkalovStaircase\scale_1200_6.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\ExtDataset\02_ChkalovStaircase\scale_1200_7.jpg,02_ChkalovStaircase,02_ChkalovStaircase
+test\ExtDataset\02_ChkalovStaircase\scale_1200_7.jpg,02_ChkalovStaircase,13_StPetersburgHermitage
 test\ExtDataset\02_ChkalovStaircase\v033f974-scaled.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\ExtDataset\02_ChkalovStaircase\v034f144.jpg,02_ChkalovStaircase,02_ChkalovStaircase
-test\ExtDataset\02_ChkalovStaircase\w1056h594fill.jpg,02_ChkalovStaircase,02_ChkalovStaircase
+test\ExtDataset\02_ChkalovStaircase\w1056h594fill.jpg,02_ChkalovStaircase,14_MoscowKremlin
 test\ExtDataset\02_ChkalovStaircase\w720h405fill.jpg,02_ChkalovStaircase,02_ChkalovStaircase
 test\ExtDataset\03_RukavishnikovEstate\006-min-png.png,03_RukavishnikovEstate,03_RukavishnikovEstate
 test\ExtDataset\03_RukavishnikovEstate\0171d445925248148ffc7b83fe435053.jpg,03_RukavishnikovEstate,03_RukavishnikovEstate
@@ -1520,10 +1520,10 @@ test\ExtDataset\03_RukavishnikovEstate\xg7HERMZAN0.jpg,03_RukavishnikovEstate,03
 test\ExtDataset\04_ArkhangelskCathedral\00894_20051207_102640.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\00894_20141008_091851.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\0ba94552fdf306214a67fba3765a791f.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\ExtDataset\04_ArkhangelskCathedral\4.jpg,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\ExtDataset\04_ArkhangelskCathedral\4.jpg,04_ArkhangelskCathedral,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\04_ArkhangelskCathedral\40842704594_fa04fbfd5e_c.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\6KvW8_5Lbz2Z.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\ExtDataset\04_ArkhangelskCathedral\7766581_900.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
+test\ExtDataset\04_ArkhangelskCathedral\7766581_900.jpg,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
 test\ExtDataset\04_ArkhangelskCathedral\ac64a542740b5fbeb4590e41345659a9534b02ed.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\bd0aed03314fa9a04074339cd0244e39.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\ca6763a697e3f536d5cd53434546d729.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -1533,13 +1533,13 @@ test\ExtDataset\04_ArkhangelskCathedral\f0b095aba6443a796300b1b051fd275c.jpg,04_
 test\ExtDataset\04_ArkhangelskCathedral\f9a9f50ee8c88ac1210be872c373e9cf.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\img8.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\IMG_7942_2014_e1.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\ExtDataset\04_ArkhangelskCathedral\LSAL3305.jpg,04_ArkhangelskCathedral,14_MoscowKremlin
+test\ExtDataset\04_ArkhangelskCathedral\LSAL3305.jpg,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
 test\ExtDataset\04_ArkhangelskCathedral\NN_Kremlin_08-2016_img3.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\orig.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\panoramio-1200x580.jpeg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\panoramio.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\pTExJS2sQ_E.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
-test\ExtDataset\04_ArkhangelskCathedral\scale_1200.jpg,04_ArkhangelskCathedral,05_PecherskyAscensionMonastery
+test\ExtDataset\04_ArkhangelskCathedral\scale_1200.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\scale_1200_1.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\scale_1200_2.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\scale_1200_3.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
@@ -1549,7 +1549,7 @@ test\ExtDataset\04_ArkhangelskCathedral\sobor-v-kremlepr_e0163a67-0c1a-49bf-90a7
 test\ExtDataset\04_ArkhangelskCathedral\sobor.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\sobor_panoramio.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
 test\ExtDataset\04_ArkhangelskCathedral\U9VOZODjPyk.jpg,04_ArkhangelskCathedral,14_MoscowKremlin
-test\ExtDataset\04_ArkhangelskCathedral\Vvl_Zxj6tx4.jpg,04_ArkhangelskCathedral,04_ArkhangelskCathedral
+test\ExtDataset\04_ArkhangelskCathedral\Vvl_Zxj6tx4.jpg,04_ArkhangelskCathedral,14_MoscowKremlin
 test\ExtDataset\05_PecherskyAscensionMonastery\003c02e0-799a-4f6d-9a69-b2f378682962.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\05372_20131109_144614.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\05373_20140919_130420.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
@@ -1568,7 +1568,7 @@ test\ExtDataset\05_PecherskyAscensionMonastery\56138.jpg,05_PecherskyAscensionMo
 test\ExtDataset\05_PecherskyAscensionMonastery\5e403c75008ce-6260-voznesenskij-pecherskij-muzhskoj-monastyr.jpeg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\77783913-4a78-4d4a-8f08-d702773e53d6.jpg,05_PecherskyAscensionMonastery,01_NizhnyNovgorodKremlin
 test\ExtDataset\05_PecherskyAscensionMonastery\90ce50ee-c50e-4c27-9928-bcbe8b26691a.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\ExtDataset\05_PecherskyAscensionMonastery\ARX.jpg,05_PecherskyAscensionMonastery,01_NizhnyNovgorodKremlin
+test\ExtDataset\05_PecherskyAscensionMonastery\ARX.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\c8c964bea768c182403f3ab77c8cf153.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\c8fe34b4-5a99-4c38-9899-2478f85be28a_328x170.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\CAG02731.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
@@ -1583,42 +1583,42 @@ test\ExtDataset\05_PecherskyAscensionMonastery\insight-mon-pech.jpg,05_Pechersky
 test\ExtDataset\05_PecherskyAscensionMonastery\istock-511807519_0x0_510.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\LnIN8gfT9T_rmQEC9FrIJzkGUeD_IIE2X3TGLfWFss-sr0q9a_BttxtO8Y7nLAp2kRdEFkRz.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\LSAL7367.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\ExtDataset\05_PecherskyAscensionMonastery\maxresdefault.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
+test\ExtDataset\05_PecherskyAscensionMonastery\maxresdefault.jpg,05_PecherskyAscensionMonastery,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\05_PecherskyAscensionMonastery\monast-pech_panoramio.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\monast-pecher.jpg,05_PecherskyAscensionMonastery,04_ArkhangelskCathedral
-test\ExtDataset\05_PecherskyAscensionMonastery\nadv-b.jpg,05_PecherskyAscensionMonastery,04_ArkhangelskCathedral
+test\ExtDataset\05_PecherskyAscensionMonastery\nadv-b.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\pech_mon_panoramio.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\pecherskiy-monastyr-v-nizhnem-novogorode_10.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\rus_pech_mon_panoramio.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\Russia_IMG_8097_2014_e1.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\scale_1200.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
 test\ExtDataset\05_PecherskyAscensionMonastery\vozn-pech-mon.jpg,05_PecherskyAscensionMonastery,05_PecherskyAscensionMonastery
-test\ExtDataset\06_ChurchOfTheNativity\0000000.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\0000000.jpg,06_ChurchOfTheNativity,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\06_ChurchOfTheNativity\00892_20050405_162739.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\00892_20050923_031137.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\00892_20140519_010850.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
-test\ExtDataset\06_ChurchOfTheNativity\00892_20140524_110629.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\00892_20140824_012534.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\00892_20140519_010850.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\00892_20140524_110629.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
+test\ExtDataset\06_ChurchOfTheNativity\00892_20140824_012534.jpg,06_ChurchOfTheNativity,28_StPeterSaviorOnSpilledBlood
 test\ExtDataset\06_ChurchOfTheNativity\00892_20161113_124259.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\00892_20210322_1643330.jpg,06_ChurchOfTheNativity,28_StPeterSaviorOnSpilledBlood
 test\ExtDataset\06_ChurchOfTheNativity\00892_20221214_1252421.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\00892_20230217_2050391.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\00892_20240107_1309430.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\1282010.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\1600421727_5f647f5f5b88a.jpg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
-test\ExtDataset\06_ChurchOfTheNativity\1669553.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\1600421727_5f647f5f5b88a.jpg,06_ChurchOfTheNativity,25_MoscowMSUHighRise
+test\ExtDataset\06_ChurchOfTheNativity\1669553.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\1925068_m.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\2024-02-07_16-13-19-x-0b7.png,06_ChurchOfTheNativity,02_ChkalovStaircase
-test\ExtDataset\06_ChurchOfTheNativity\23d495e77c19ff7c597c57962f3f4e5e.jpg,06_ChurchOfTheNativity,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\06_ChurchOfTheNativity\2024-02-07_16-13-19-x-0b7.png,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
+test\ExtDataset\06_ChurchOfTheNativity\23d495e77c19ff7c597c57962f3f4e5e.jpg,06_ChurchOfTheNativity,28_StPeterSaviorOnSpilledBlood
 test\ExtDataset\06_ChurchOfTheNativity\35396498_65b96be5c2.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\39092885.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\39092885.jpg,06_ChurchOfTheNativity,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\06_ChurchOfTheNativity\43246a194a.jpg,06_ChurchOfTheNativity,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\06_ChurchOfTheNativity\479d9afc45c7b0b0c7dfe4401a0d2e4f.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\545b2194250f2.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\5462152.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\6763226.jpg,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
 test\ExtDataset\06_ChurchOfTheNativity\7.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\811822_main.jpg,06_ChurchOfTheNativity,28_StPeterSaviorOnSpilledBlood
+test\ExtDataset\06_ChurchOfTheNativity\811822_main.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\81d6a6f0-4421-11ea-a31b-02d82f4896e8.800x600.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\94b5141285ef4bdd0958b26d08fbf80f.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\a2befdc61bec8ad5fdd9410dd7a20e9d.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -1626,17 +1626,17 @@ test\ExtDataset\06_ChurchOfTheNativity\caption.jpg,06_ChurchOfTheNativity,06_Chu
 test\ExtDataset\06_ChurchOfTheNativity\doruhpkehtwg4oc0kg0kkows4.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\fd4cf3574a.jpg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
 test\ExtDataset\06_ChurchOfTheNativity\gallery-landmark-957-2b09.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\IMGP2895.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
+test\ExtDataset\06_ChurchOfTheNativity\IMGP2895.jpg,06_ChurchOfTheNativity,26_StPeterSmolnyCathedral
 test\ExtDataset\06_ChurchOfTheNativity\rozhd_cerkov.JPG,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\rozhd_cerkov_1.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\rozhdestvenskaya-cerkov-v-nizhnem-novgorode_7.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
-test\ExtDataset\06_ChurchOfTheNativity\scale_1200.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\scale_1200_1.jpg,06_ChurchOfTheNativity,17_MoscowStBasilsCathedral
+test\ExtDataset\06_ChurchOfTheNativity\scale_1200.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
+test\ExtDataset\06_ChurchOfTheNativity\scale_1200_1.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\scale_1200_2.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\scale_1200_3.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
+test\ExtDataset\06_ChurchOfTheNativity\scale_1200_3.jpg,06_ChurchOfTheNativity,25_MoscowMSUHighRise
 test\ExtDataset\06_ChurchOfTheNativity\scale_1200_4.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\scale_1200_5.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
-test\ExtDataset\06_ChurchOfTheNativity\scale_1200_6.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
+test\ExtDataset\06_ChurchOfTheNativity\scale_1200_6.jpg,06_ChurchOfTheNativity,14_MoscowKremlin
 test\ExtDataset\06_ChurchOfTheNativity\scale_1200_7.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\scale_1200_8.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
 test\ExtDataset\06_ChurchOfTheNativity\SHA01535.jpg,06_ChurchOfTheNativity,06_ChurchOfTheNativity
@@ -1728,26 +1728,26 @@ test\ExtDataset\09_NizhnyNovgorodCathedralMosque\NN_Cathedral_Mosque_08-2016.jpg
 test\ExtDataset\09_NizhnyNovgorodCathedralMosque\regnum_picture_1663052316124957_social.jpg,09_NizhnyNovgorodCathedralMosque,09_NizhnyNovgorodCathedralMosque
 test\ExtDataset\10_AlexanderNevskyCathedral\01787_20221021_2152531.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\18-1-scaled.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\30-iyunya.-Aleksandro-Nevskij-kafedralnyj-sobor-Nizhnego-Novgoroda-foto-Aleksandra-Frolova.jpg,10_AlexanderNevskyCathedral,02_ChkalovStaircase
+test\ExtDataset\10_AlexanderNevskyCathedral\30-iyunya.-Aleksandro-Nevskij-kafedralnyj-sobor-Nizhnego-Novgoroda-foto-Aleksandra-Frolova.jpg,10_AlexanderNevskyCathedral,14_MoscowKremlin
 test\ExtDataset\10_AlexanderNevskyCathedral\41976597094_54e51db50c_b.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\68eea4399f8689bee949b620.1600x1200.jpeg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\7535176.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\_MG_2349-HDR.JPG,10_AlexanderNevskyCathedral,14_MoscowKremlin
-test\ExtDataset\10_AlexanderNevskyCathedral\b1526a74514dab28070a2efbb8f5d156.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
+test\ExtDataset\10_AlexanderNevskyCathedral\b1526a74514dab28070a2efbb8f5d156.jpg,10_AlexanderNevskyCathedral,28_StPeterSaviorOnSpilledBlood
 test\ExtDataset\10_AlexanderNevskyCathedral\church.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\church_1.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\church_4.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0128-1.jpg,10_AlexanderNevskyCathedral,17_MoscowStBasilsCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0189-358x239.jpg,10_AlexanderNevskyCathedral,16_ChurchOfTheNativityWithTheRoyalChapel
-test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0211-1075x500-1640093093.jpg,10_AlexanderNevskyCathedral,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0128-1.jpg,10_AlexanderNevskyCathedral,14_MoscowKremlin
+test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0189-358x239.jpg,10_AlexanderNevskyCathedral,06_ChurchOfTheNativity
+test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0211-1075x500-1640093093.jpg,10_AlexanderNevskyCathedral,14_MoscowKremlin
 test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0220.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0230.jpg,10_AlexanderNevskyCathedral,17_MoscowStBasilsCathedral
+test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0230.jpg,10_AlexanderNevskyCathedral,26_StPeterSmolnyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\DJI_0767.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\edbc1d08-eb4a-49aa-8964-f011bde17977.jpg,10_AlexanderNevskyCathedral,05_PecherskyAscensionMonastery
+test\ExtDataset\10_AlexanderNevskyCathedral\edbc1d08-eb4a-49aa-8964-f011bde17977.jpg,10_AlexanderNevskyCathedral,20_StPeterRussianMuseum
 test\ExtDataset\10_AlexanderNevskyCathedral\i.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\IMG00001-2.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\IMG00004-1.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
-test\ExtDataset\10_AlexanderNevskyCathedral\Nizhny_Novgorod._Alexander_Nevsky_Cathedral_(3).jpg,10_AlexanderNevskyCathedral,02_ChkalovStaircase
+test\ExtDataset\10_AlexanderNevskyCathedral\Nizhny_Novgorod._Alexander_Nevsky_Cathedral_(3).jpg,10_AlexanderNevskyCathedral,14_MoscowKremlin
 test\ExtDataset\10_AlexanderNevskyCathedral\NN_AlexanderNevsky_Cathedral_08-2016.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\NN_Saint_Alexander_Nevsky_Cathedral_01-11-2021_09.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\10_AlexanderNevskyCathedral\Saint_Alexander_Nevsky_Cathedral_(N.Novgorod).jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
@@ -1756,15 +1756,15 @@ test\ExtDataset\10_AlexanderNevskyCathedral\sobor-aleksandra-nevskogo-v-nizhnem-
 test\ExtDataset\10_AlexanderNevskyCathedral\sobor-aleksandra-nevskogo-v-nizhnem-novgorode_8.jpg,10_AlexanderNevskyCathedral,05_PecherskyAscensionMonastery
 test\ExtDataset\10_AlexanderNevskyCathedral\sobor-aleksandra-nevskogo-v-nizhnem-novgorode_9.jpg,10_AlexanderNevskyCathedral,10_AlexanderNevskyCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\00895_20050523_015242.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\00895_20070924_232409.jpg,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
+test\ExtDataset\11_SpasskyOldFairCathedral\00895_20070924_232409.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\00895_20160729_001639.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\00895_20180416_215637.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\00895_20231126_1108575.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\00895_20231126_1109009.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
+test\ExtDataset\11_SpasskyOldFairCathedral\00895_20231126_1109009.jpg,11_SpasskyOldFairCathedral,05_PecherskyAscensionMonastery
 test\ExtDataset\11_SpasskyOldFairCathedral\1076709_main.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\1fec4a0e-fd01-4843-ab85-ea1a682d6282.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\2890_1569432217.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\33u-3-1024x683.jpg,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
+test\ExtDataset\11_SpasskyOldFairCathedral\33u-3-1024x683.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\3h4yvy433tycc8w4gsko0wco0.jpg,11_SpasskyOldFairCathedral,09_NizhnyNovgorodCathedralMosque
 test\ExtDataset\11_SpasskyOldFairCathedral\5751a50ab257122bf78830d3ca869c20.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\95f0bb00-c901-45ad-8e4b-990282997fd4_800x600.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
@@ -1774,16 +1774,16 @@ test\ExtDataset\11_SpasskyOldFairCathedral\a87cb2c6-0c21-11ec-a54d-62d5336113ac.
 test\ExtDataset\11_SpasskyOldFairCathedral\caption.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church_1.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\church_2.jpg,11_SpasskyOldFairCathedral,05_PecherskyAscensionMonastery
+test\ExtDataset\11_SpasskyOldFairCathedral\church_2.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church_3.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church_4.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church_5.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\church_6.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\E7185-NN-Transfiguration.jpg,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
+test\ExtDataset\11_SpasskyOldFairCathedral\E7185-NN-Transfiguration.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\h-31965.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\Spasskij-Staroyarmarochnyj-sobor.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\staroyarmarochny2.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
-test\ExtDataset\11_SpasskyOldFairCathedral\Staroyarmarochny_Cathedral_in_Nizhny_Novgorod.jpg,11_SpasskyOldFairCathedral,18_MoscowCathedralOfChristTheSavior
+test\ExtDataset\11_SpasskyOldFairCathedral\Staroyarmarochny_Cathedral_in_Nizhny_Novgorod.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\11_SpasskyOldFairCathedral\Staroyarmarochnyj1.jpg,11_SpasskyOldFairCathedral,11_SpasskyOldFairCathedral
 test\ExtDataset\12_NizhnyNovgorodFair\0ae3lfzufhq_1.jpg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
 test\ExtDataset\12_NizhnyNovgorodFair\14930dbe24903971f9b098e44d10702e.jpg,12_NizhnyNovgorodFair,12_NizhnyNovgorodFair
@@ -1848,7 +1848,7 @@ test\ExtDataset\13_StPetersburgHermitage\caption(3).jpg,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\caption(4).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\caption(5).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\caption(6).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
-test\ExtDataset\13_StPetersburgHermitage\caption(7).jpg,13_StPetersburgHermitage,08_PalaceOfLabor
+test\ExtDataset\13_StPetersburgHermitage\caption(7).jpg,13_StPetersburgHermitage,00_Other
 test\ExtDataset\13_StPetersburgHermitage\caption(8).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\caption(9).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\caption.jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
@@ -1858,7 +1858,7 @@ test\ExtDataset\13_StPetersburgHermitage\ermitazh-1330-530x322.jpg,13_StPetersbu
 test\ExtDataset\13_StPetersburgHermitage\fasad-ermitazha-91850big.jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (1).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (2).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
-test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (3).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
+test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (3).jpg,13_StPetersburgHermitage,19_StPeterStIsaacsCathedral
 test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (4).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (5).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di (6).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
@@ -1868,7 +1868,7 @@ test\ExtDataset\13_StPetersburgHermitage\i-tesori-artistici-di.jpg,13_StPetersbu
 test\ExtDataset\13_StPetersburgHermitage\i.jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-oggetti.jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (1).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
-test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (2).jpg,13_StPetersburgHermitage,10_AlexanderNevskyCathedral
+test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (2).jpg,13_StPetersburgHermitage,02_ChkalovStaircase
 test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (3).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (4).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
 test\ExtDataset\13_StPetersburgHermitage\ospita-migliaia-di-preziosi (5).jpg,13_StPetersburgHermitage,13_StPetersburgHermitage
@@ -1900,7 +1900,7 @@ test\ExtDataset\14_MoscowKremlin\img-20191001-032330-largejpg.jpg,14_MoscowKreml
 test\ExtDataset\14_MoscowKremlin\img-20191003-041942-largejpg.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\img-20191005-015411-largejpg.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\kreml.jpg,14_MoscowKremlin,14_MoscowKremlin
-test\ExtDataset\14_MoscowKremlin\kremlin-wall.jpg,14_MoscowKremlin,01_NizhnyNovgorodKremlin
+test\ExtDataset\14_MoscowKremlin\kremlin-wall.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\kremlin-walls-and-towers (10).jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\kremlin-walls-and-towers (11).jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\kremlin-walls-and-towers (12).jpg,14_MoscowKremlin,14_MoscowKremlin
@@ -1939,7 +1939,7 @@ test\ExtDataset\14_MoscowKremlin\the-kremlin-walls-towers (5).jpg,14_MoscowKreml
 test\ExtDataset\14_MoscowKremlin\the-kremlin-walls-towers.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\the-kremlin.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\the-road-between-the.jpg,14_MoscowKremlin,14_MoscowKremlin
-test\ExtDataset\14_MoscowKremlin\tower.jpg,14_MoscowKremlin,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\14_MoscowKremlin\tower.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\towers.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\14_MoscowKremlin\vue-depuis-les-rives.jpg,14_MoscowKremlin,14_MoscowKremlin
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\0a43befd934f785d492456300071b22c.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
@@ -1949,7 +1949,7 @@ test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\20200309-134407-largejpg.jpg
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\54286f46eb26276ef80dd58c49947734.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\594ae908a3161a123f34783c2605b92a.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\68fde304d4f74d9d6bd9ec38d4b88a9f.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\756600798516136.jpg,15_NNStateAcademicDramaTheaterGorky,08_PalaceOfLabor
+test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\756600798516136.jpg,15_NNStateAcademicDramaTheaterGorky,00_Other
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\7775718_900.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\799bad5a3b514f096e69bbc4a7896cd959c525783f591189765324.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\_normal.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
@@ -1982,12 +1982,12 @@ test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\scale_1200_1.jpg,15_NNStateA
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\scale_1200_2.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\teatr_gorkogo_nnovgorod1.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
 test\ExtDataset\15_NNStateAcademicDramaTheaterGorky\vok_javhdqkbwh_jtgwqd480okouq3jgegytpncl9vs1rjsr7-1ffpipkwxm26t-xg5_-euv1vyiaj6icn_kdxf.jpg,15_NNStateAcademicDramaTheaterGorky,15_NNStateAcademicDramaTheaterGorky
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01403_20201108_113833.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01403_20201108_113833.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01403_20220821_1427530.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01403_20230217_2047267.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01403_20250502_2253133.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01646.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,04_ArkhangelskCathedral
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\12623_20141220_223601.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,28_StPeterSaviorOnSpilledBlood
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\01646.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,06_ChurchOfTheNativity
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\12623_20141220_223601.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\1506414.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\1688725933_cerkov-ioanna-predtechi.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\42_big.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
@@ -1998,7 +1998,7 @@ test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\5475.jpg,16_ChurchOfThe
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\5d1a95e2d20b2abd.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\8b11ba0b91a4c73a.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\a0763a25cc545e91.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\caption.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\caption.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\cerkov_rozhdestva_ioanna_predtechi_na_torgu_v_nizhnem_novgorode_5.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\Cerkovkreml.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
@@ -2007,7 +2007,7 @@ test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_10.jpg,16_Church
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_2.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_3.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_4.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_5.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_5.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_6.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_7.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\church_8.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
@@ -2018,7 +2018,7 @@ test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\d38ba4da83d6f610.jpg,16
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\ioann_predtecha.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\LSAL4806.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\medium.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
-test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\orig.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,05_PecherskyAscensionMonastery
+test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\orig.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,10_AlexanderNevskyCathedral
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\top-20463_800.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\16_ChurchOfTheNativityWithTheRoyalChapel\tserkov-rozhdestva-ioanna-predtechi-v-nizhnem-novgorode.jpg,16_ChurchOfTheNativityWithTheRoyalChapel,16_ChurchOfTheNativityWithTheRoyalChapel
 test\ExtDataset\17_MoscowStBasilsCathedral\131030121411.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
@@ -2055,7 +2055,7 @@ test\ExtDataset\17_MoscowStBasilsCathedral\church_3.JPG,17_MoscowStBasilsCathedr
 test\ExtDataset\17_MoscowStBasilsCathedral\church_4.jpg,17_MoscowStBasilsCathedral,06_ChurchOfTheNativity
 test\ExtDataset\17_MoscowStBasilsCathedral\church_6.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
 test\ExtDataset\17_MoscowStBasilsCathedral\church_7.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
-test\ExtDataset\17_MoscowStBasilsCathedral\church_8.jpg,17_MoscowStBasilsCathedral,06_ChurchOfTheNativity
+test\ExtDataset\17_MoscowStBasilsCathedral\church_8.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
 test\ExtDataset\17_MoscowStBasilsCathedral\church_9.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
 test\ExtDataset\17_MoscowStBasilsCathedral\dde3d7d479d4fae33c3cbdf0b4776680.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
 test\ExtDataset\17_MoscowStBasilsCathedral\ddfa09b7b6c852083cc3b3b48f3c6eeb.jpg,17_MoscowStBasilsCathedral,17_MoscowStBasilsCathedral
@@ -2086,7 +2086,7 @@ test\ExtDataset\18_MoscowCathedralOfChristTheSavior\Cathedral_of_Christ_the_Savi
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\Cathedral_of_Christ_the_Saviour_3.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\Cathedral_of_Christ_the_Saviour_Moscow_-_close-up4.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
-test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church_1.jpg,18_MoscowCathedralOfChristTheSavior,05_PecherskyAscensionMonastery
+test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church_1.jpg,18_MoscowCathedralOfChristTheSavior,24_MoscowPashkovHouse
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church_10.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church_11.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
 test\ExtDataset\18_MoscowCathedralOfChristTheSavior\church_12.jpg,18_MoscowCathedralOfChristTheSavior,18_MoscowCathedralOfChristTheSavior
@@ -2223,13 +2223,13 @@ test\ExtDataset\22_SirotkinHouse\XO9QmHmUs7yaSdgCE8o-ptJFHSi7VpQJkHZ70ni0EJ1DAis
 test\ExtDataset\22_SirotkinHouse\Дом_Сироткина.JPG,22_SirotkinHouse,11_SpasskyOldFairCathedral
 test\ExtDataset\23_Nizhpolograf\-FOmz3XqLlI.jpg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\2e8118e394afc08a41ee734695d4849f.jpg,23_Nizhpolograf,23_Nizhpolograf
-test\ExtDataset\23_Nizhpolograf\3257268b18af5a2035db5abcba7e9d97fed484501966e34e3b6eb99b958e.jpg,23_Nizhpolograf,00_Other
-test\ExtDataset\23_Nizhpolograf\4-11.jpg,23_Nizhpolograf,23_Nizhpolograf
+test\ExtDataset\23_Nizhpolograf\3257268b18af5a2035db5abcba7e9d97fed484501966e34e3b6eb99b958e.jpg,23_Nizhpolograf,23_Nizhpolograf
+test\ExtDataset\23_Nizhpolograf\4-11.jpg,23_Nizhpolograf,09_NizhnyNovgorodCathedralMosque
 test\ExtDataset\23_Nizhpolograf\534wvvx65onrz_1w72gfk.jpeg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\598cc2c49fd078e79becb4bccc17f96c57aa6d2def271f346552afb2c8b0.jpg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\7-2.jpg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\95HLmW5HHYM.jpg,23_Nizhpolograf,23_Nizhpolograf
-test\ExtDataset\23_Nizhpolograf\basisnn_1.jpg,23_Nizhpolograf,03_RukavishnikovEstate
+test\ExtDataset\23_Nizhpolograf\basisnn_1.jpg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\caption.jpg,23_Nizhpolograf,23_Nizhpolograf
 test\ExtDataset\23_Nizhpolograf\chPb_NP_lURfzne7wer6vkQVCZEpn2NWO3cprLE7qfA.jpg,23_Nizhpolograf,25_MoscowMSUHighRise
 test\ExtDataset\23_Nizhpolograf\Nizhny-Novgorod-Inkombank-1465.jpg,23_Nizhpolograf,23_Nizhpolograf
@@ -2242,7 +2242,7 @@ test\ExtDataset\24_MoscowPashkovHouse\2586317_900.jpg,24_MoscowPashkovHouse,24_M
 test\ExtDataset\24_MoscowPashkovHouse\3025737866.jpeg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
 test\ExtDataset\24_MoscowPashkovHouse\346934036510500.jpeg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
 test\ExtDataset\24_MoscowPashkovHouse\346935699751343.jpeg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
-test\ExtDataset\24_MoscowPashkovHouse\346935701729825.jpeg,24_MoscowPashkovHouse,22_SirotkinHouse
+test\ExtDataset\24_MoscowPashkovHouse\346935701729825.jpeg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
 test\ExtDataset\24_MoscowPashkovHouse\3b983047f9bb4d1f20d705bfb2486a64.jpg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
 test\ExtDataset\24_MoscowPashkovHouse\403029945_0_0_3077_2048_768x0_80_0_1_8ac8492bc37843375585be54d8df774a.jpg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
 test\ExtDataset\24_MoscowPashkovHouse\4nvhi1y3g4g0c0cg0coc0kkwc.jpg,24_MoscowPashkovHouse,24_MoscowPashkovHouse
@@ -2273,7 +2273,7 @@ test\ExtDataset\25_MoscowMSUHighRise\4159977859_4cb3a8a92d_b.jpg,25_MoscowMSUHig
 test\ExtDataset\25_MoscowMSUHighRise\45b1deece1879bd34b1dc2128a7634cb.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\25_MoscowMSUHighRise\8cdd827f7e1840a605b4a069cd414177.jpeg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\25_MoscowMSUHighRise\9b5b7ab09bf0d0d0c644d7959417052a.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
-test\ExtDataset\25_MoscowMSUHighRise\G2.jpg,25_MoscowMSUHighRise,21_StPeterKazanCathedral
+test\ExtDataset\25_MoscowMSUHighRise\G2.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\25_MoscowMSUHighRise\glavnoe-zdanie-mgu-93502big.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\25_MoscowMSUHighRise\Lomonosov_Moscow_State_University)_October_2010.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\25_MoscowMSUHighRise\Lomonosov_University_Moscow.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
@@ -2291,9 +2291,9 @@ test\ExtDataset\25_MoscowMSUHighRise\scale_1200.jpg,25_MoscowMSUHighRise,25_Mosc
 test\ExtDataset\25_MoscowMSUHighRise\znnzn6m4abbgas215lqo837hfwvp4vhb.jpg,25_MoscowMSUHighRise,25_MoscowMSUHighRise
 test\ExtDataset\26_StPeterSmolnyCathedral\0202Fa1._Санкт-Петербург._Смольный_собор.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
 test\ExtDataset\26_StPeterSmolnyCathedral\266155.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
-test\ExtDataset\26_StPeterSmolnyCathedral\__medium_photo_2025-10-07 14.31.58.jpeg.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
+test\ExtDataset\26_StPeterSmolnyCathedral\__medium_photo_2025-10-07 14.31.58.jpeg.jpg,26_StPeterSmolnyCathedral,12_NizhnyNovgorodFair
 test\ExtDataset\26_StPeterSmolnyCathedral\__medium_открытый город смольный_н. сергеева039.jpg.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
-test\ExtDataset\26_StPeterSmolnyCathedral\c8625fe4a91428d9fafe1550b802a535.jpg,26_StPeterSmolnyCathedral,10_AlexanderNevskyCathedral
+test\ExtDataset\26_StPeterSmolnyCathedral\c8625fe4a91428d9fafe1550b802a535.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
 test\ExtDataset\26_StPeterSmolnyCathedral\dffd0f6d48153726cbfb495466fcd77f.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
 test\ExtDataset\26_StPeterSmolnyCathedral\f7b9b69ee6c34543b7acab830ffabdbb.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
 test\ExtDataset\26_StPeterSmolnyCathedral\maxresdefault.jpg,26_StPeterSmolnyCathedral,26_StPeterSmolnyCathedral
@@ -2306,7 +2306,7 @@ test\ExtDataset\26_StPeterSmolnyCathedral\Смольный_собор_2.jpg,26_S
 test\ExtDataset\27_StPeterSingerHouse\-0oH9CCur5LdZMiQHK4qBddr6Zo-1920.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
 test\ExtDataset\27_StPeterSingerHouse\06091328_2006_Санкт-Петербург_Невский_проспект_28_Дом_компании_«Зингер».jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
 test\ExtDataset\27_StPeterSingerHouse\065._St._Petersburg._House_of_the_company__Singer_.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
-test\ExtDataset\27_StPeterSingerHouse\115976.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
+test\ExtDataset\27_StPeterSingerHouse\115976.jpg,27_StPeterSingerHouse,00_Other
 test\ExtDataset\27_StPeterSingerHouse\4510593_original.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
 test\ExtDataset\27_StPeterSingerHouse\69e35bc120891ff4ed242ce081f36098.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse
 test\ExtDataset\27_StPeterSingerHouse\6c931e9f2f46b3357ff486d7200ed00d.jpg,27_StPeterSingerHouse,27_StPeterSingerHouse

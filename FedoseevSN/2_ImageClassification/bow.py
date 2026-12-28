@@ -6,7 +6,6 @@ from pathlib import Path
 import cv2
 import joblib
 import numpy as np
-from sklearn.decomposition import PCA
 
 from classifiers import create_classifier
 from data import read_image
@@ -17,15 +16,14 @@ logger = logging.getLogger(__name__)
 
 class BagOfWords:
     def __init__(self, extractor_name: str, extractor_params: dict, vocab_size: int = 500,
-                 pca_dim: int = 128, classifier_name: str = "linear_svm", seed: int = 42):
+                 classifier_name: str = "linear_svm", seed: int = 42):
         self.extractor_name = extractor_name
         self.extractor_params = dict(extractor_params)
         self.extractor = FeatureExtractor.create(extractor_name, **extractor_params)
         self.vocab_size = int(vocab_size)
-        self.pca_dim = int(pca_dim) if extractor_name in ("efficientnet_b0", "resnet50") else 0
         self.classifier_name = classifier_name
         self.seed = int(seed)
-        self.pca: PCA | None = None
+        self.pca = None  # Only restored for models saved before PCA was removed from training.
         self.vocabulary: np.ndarray | None = None
         self.classifier = None
         self.classes: list[str] = []
@@ -64,22 +62,14 @@ class BagOfWords:
         if len(descriptors) < self.vocab_size:
             raise RuntimeError(f"Дескрипторов ({len(descriptors)}) меньше K={self.vocab_size}")
 
-        if self.pca_dim:
-            n_components = min(self.pca_dim, descriptors.shape[1], len(descriptors) - 1)
-            self.pca = PCA(n_components=n_components, svd_solver="randomized", random_state=self.seed)
-            # Fit on a bounded random subset to keep peak RAM reasonable.
-            fit_n = min(len(descriptors), 20_000)
-            fit_idx = rng.choice(len(descriptors), size=fit_n, replace=False)
-            self.pca.fit(descriptors[fit_idx])
-            descriptors = self._project(descriptors)
-            logger.info("PCA: %d -> %d признаков", self.pca.n_features_in_, self.pca.n_components_)
-
         criteria = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 100, 1e-4)
-        compactness, labels, centers = cv2.kmeans(
+        compactness, _, centers = cv2.kmeans(
             descriptors, self.vocab_size, None, criteria, 3, cv2.KMEANS_PP_CENTERS
         )
         self.vocabulary = centers.astype(np.float32)
-        logger.info("Словарь построен: K=%d, compactness=%.3f", self.vocab_size, compactness)
+        self.pca = None
+        logger.info("Словарь построен: K=%d, размерность=%d, compactness=%.3f",
+                    self.vocab_size, centers.shape[1], compactness)
 
     def assign_words(self, descriptors: np.ndarray, chunk_size: int = 4096) -> np.ndarray:
         if self.vocabulary is None:
@@ -148,14 +138,14 @@ class BagOfWords:
             "extractor_name": self.extractor_name,
             "extractor_params": self.extractor_params,
             "vocab_size": self.vocab_size,
-            "pca_dim": self.pca_dim,
-            "pca": self.pca,
             "vocabulary": self.vocabulary,
             "classifier_name": self.classifier_name,
             "classifier": self.classifier,
             "classes": self.classes,
             "seed": self.seed,
         }
+        if self.pca is not None:
+            payload["pca"] = self.pca
         joblib.dump(payload, path, compress=3)
         logger.info("Модель сохранена: %s", path)
 
@@ -165,9 +155,9 @@ class BagOfWords:
         params = dict(payload["extractor_params"])
         if "device" in params:
             params["device"] = device if payload["extractor_name"] in ("efficientnet_b0", "resnet50") else "cpu"
-        model = cls(payload["extractor_name"], params, payload["vocab_size"], payload["pca_dim"],
+        model = cls(payload["extractor_name"], params, payload["vocab_size"],
                     payload["classifier_name"], payload["seed"])
-        model.pca = payload["pca"]
+        model.pca = payload.get("pca")
         model.vocabulary = payload["vocabulary"]
         model.classifier = payload["classifier"]
         model.classes = payload["classes"]
